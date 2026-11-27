@@ -1,0 +1,37 @@
+{
+  "version": "1.2.0",
+  "file": "kies-game-1.2.0.zip",
+  "size": 798790,
+  "sha256": "bf866e06aeb3fe4efbf59ba86fa4513778b1b1541c91796e88e38d29bc3d657b",
+  "launcher": "1.0.1",
+  "notes": [
+    {
+      "version": "1.2.0",
+      "date": "27 Nov 2026",
+      "items": [
+        "New launcher with automatic updates",
+        "Kies now chant with the real recording — 3D sound that comes from the kie, mouths move with it",
+        "Big graphics upgrade: ambient occlusion, surface detail, clouds, Jupiter dust storms, natural rocks and trees",
+        "Rebuilt player characters and kie faces",
+        "New Kies of Jupiter logo and icon",
+        "Multiplayer now checks everyone is on the same version"
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "date": "27 Nov 2026",
+      "items": [
+        "Rejoin after a disconnect and keep your inventory",
+        "Much bigger grab zones for shop items, faster hold-E stealing",
+        "Longer punch and sword reach, swords hit up to 3 kies"
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "date": "27 Nov 2026",
+      "items": [
+        "First release"
+      ]
+    }
+  ]
+}
