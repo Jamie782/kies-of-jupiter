@@ -1,10 +1,28 @@
 {
-  "version": "1.2.0",
-  "file": "kies-game-1.2.0.zip",
-  "size": 798790,
-  "sha256": "bf866e06aeb3fe4efbf59ba86fa4513778b1b1541c91796e88e38d29bc3d657b",
+  "version": "1.3.0",
+  "file": "kies-game-1.3.0.zip",
+  "size": 816769,
+  "sha256": "7e0546f87497dd35de1de4b6620ff66f73b29cd64ff26650e8780e0646ea49df",
   "launcher": "1.0.1",
   "notes": [
+    {
+      "version": "1.3.0",
+      "date": "27 Nov 2026",
+      "items": [
+        "BOSS FIGHT: when the rocket is repaired and you go to board, a boss key lands behind you — beat it to escape",
+        "6 bosses: Inferno Key, Golden King, Void Key, Frostbite Key, Blood Demon and Toxic Key, each with 2 unique attacks + summoning 6 minion keys",
+        "Inferno: lava rain and parry-able fireballs (rally it back 5 times...)",
+        "Golden King: the crown cage and insta-kill golden pillars",
+        "Void: black hole and blue/orange void bullets",
+        "Frostbite: freezing frost beam and frost bullet spam",
+        "Blood Demon: Arms From The Underworld (mash E/Q) and Don't Look At Me",
+        "Toxic: toxic spit puddles and lingering poison burst",
+        "Bosses chant in a deep echoing voice; close-range slams can be parried",
+        "Building: walls, doors, floors, ceilings and stairs can't be broken",
+        "Building: stack walls on walls, new floors, ceilings and stairs, flat 3 m level grid",
+        "R now rotates builds 4 ways"
+      ]
+    },
     {
       "version": "1.2.0",
       "date": "27 Nov 2026",
