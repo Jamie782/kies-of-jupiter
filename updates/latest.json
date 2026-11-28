@@ -1,18 +1,31 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "core": {
     "version": "2.0.1",
     "file": "kies-launcher-core-2.0.1.zip",
     "size": 717717,
-    "sha256": "aeb674bc115925e444fa336d178ef5d635be547f8d29a8bd76d9acd93676e72f",
+    "sha256": "96413ef87865a53a5552dbfea13fdc40fa356a58efc92d2c1bd47257fe5d32c5",
     "minLauncher": "1.2.0"
   },
-  "file": "kies-game-1.5.0.zip",
-  "size": 831012,
-  "sha256": "62e4050f38ecb80fd4e1146f67d536cbb211b900c1ae72f543afc07994a4a5dc",
+  "file": "kies-game-1.6.0.zip",
+  "size": 835263,
+  "sha256": "27c7fc48eca84fd3c960742773039965f021952a2820ec949b1714f530f2b366",
   "launcher": "1.2.0",
   "discordAppId": "1576157912529895514",
   "notes": [
+    {
+      "version": "1.6.0",
+      "date": "28 Nov 2026",
+      "items": [
+        "Shovel (2 sticks + 1 of any material): hold left-click to dig. Better material digs bigger and faster",
+        "Smoother (1 stick + 3 of any material): hold left-click to even out the ground. Hold Q for stronger, E for weaker, with a strength bar on the left",
+        "Bucket of Dirt (2 iron + 1 stick): fill craters back in",
+        "Dug ground is saved and shared with everyone in the game",
+        "Bed (6 logs): press E to set your spawn point. At night, press E to sleep; when everyone's asleep it skips to morning",
+        "Die to the Golden King after it's dropped its crown and you come back inside the crown",
+        "Q drops one of what you're holding for a teammate, Ctrl+Q drops the whole stack. You can't instantly pick your own drop back up"
+      ]
+    },
     {
       "version": "1.5.0",
       "date": "28 Nov 2026",
