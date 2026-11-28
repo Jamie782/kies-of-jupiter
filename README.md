@@ -12,6 +12,10 @@
 
 If Windows says *"Windows protected your PC"*, click **More info → Run anyway** (the launcher isn't code-signed).
 
+## Download (Linux — Arch and other x86_64 distros)
+
+Native build, no Wine needed. Download `KiesOfJupiter-Launcher-Linux.tar.gz`, extract it, and run `./install.sh` inside the folder. It adds Kies of Jupiter to your app menu and a `kies-of-jupiter` command.
+
 ## How it plays
 
 - **Town (15:00):** steal food, water, seeds and saplings from supermarkets, restaurants, the garden centre and houses.

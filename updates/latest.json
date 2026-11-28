@@ -1,10 +1,18 @@
 {
-  "version": "1.3.0",
-  "file": "kies-game-1.3.0.zip",
-  "size": 816769,
-  "sha256": "7e0546f87497dd35de1de4b6620ff66f73b29cd64ff26650e8780e0646ea49df",
+  "version": "1.3.1",
+  "file": "kies-game-1.3.1.zip",
+  "size": 816966,
+  "sha256": "932a04e3bc8f7b069d5dc2759bc64cab9a464053fe4db4c79c570edeba34a9b4",
   "launcher": "1.0.1",
   "notes": [
+    {
+      "version": "1.3.1",
+      "date": "28 Nov 2026",
+      "items": [
+        "Trees now grow wild on Jupiter, including some close to the rocket, so you can always get logs and sticks",
+        "Existing saves get the new trees too"
+      ]
+    },
     {
       "version": "1.3.0",
       "date": "27 Nov 2026",
