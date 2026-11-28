@@ -1,18 +1,28 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "core": {
     "version": "2.0.1",
     "file": "kies-launcher-core-2.0.1.zip",
     "size": 717717,
-    "sha256": "3bae1d84d8a01c0c74becd0d895f6415553c368345ec76afe96ccf05d94e7b39",
+    "sha256": "9a1e9e4710a8a5ec20b79cbec1bb38670a982282a1b02b43bc89720ddb236ff3",
     "minLauncher": "1.2.0"
   },
-  "file": "kies-game-1.4.0.zip",
-  "size": 823321,
-  "sha256": "dcddf60eff50ab6554538257ddd34472a6dbd2ef1ff61491cb6d51027304b575",
+  "file": "kies-game-1.4.1.zip",
+  "size": 823574,
+  "sha256": "9412983f5cf23f2c301ee5153db9d92fbb6d9fab4f5b6043184885abc467fcc1",
   "launcher": "1.2.0",
   "discordAppId": "1576157912529895514",
   "notes": [
+    {
+      "version": "1.4.1",
+      "date": "28 Nov 2026",
+      "items": [
+        "Walls are square now: every wall, door, floor and ceiling is 3 m × 3 m, so a wall is as wide as it is tall",
+        "Stairs are 3 m deep, so they're a gentler climb and line up with floors",
+        "Doors have a frame on each side of the doorway",
+        "Existing bases are spread onto the bigger grid automatically, so walls and floors still join up"
+      ]
+    },
     {
       "version": "1.4.0",
       "date": "28 Nov 2026",
