@@ -1,18 +1,25 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "core": {
     "version": "2.0.1",
     "file": "kies-launcher-core-2.0.1.zip",
     "size": 717717,
-    "sha256": "96413ef87865a53a5552dbfea13fdc40fa356a58efc92d2c1bd47257fe5d32c5",
+    "sha256": "95505ca4ab066418efe9e0c1bb5d8bf070882e3d59294e24d192ade1d652385f",
     "minLauncher": "1.2.0"
   },
-  "file": "kies-game-1.6.0.zip",
-  "size": 835263,
-  "sha256": "27c7fc48eca84fd3c960742773039965f021952a2820ec949b1714f530f2b366",
+  "file": "kies-game-1.6.1.zip",
+  "size": 835471,
+  "sha256": "c92daffb491aad99d427d3f9575b2eb328fcf449b2eb797391acbefd44c84a9c",
   "launcher": "1.2.0",
   "discordAppId": "1576157912529895514",
   "notes": [
+    {
+      "version": "1.6.1",
+      "date": "28 Nov 2026",
+      "items": [
+        "Fixed: joining a friend's game could get stuck on Loading forever. Big worlds (lots of ore, builds, digging and dropped loot) were too big to send in one go, so they're now sent in pieces"
+      ]
+    },
     {
       "version": "1.6.0",
       "date": "28 Nov 2026",
