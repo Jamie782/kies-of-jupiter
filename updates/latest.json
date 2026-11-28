@@ -1,18 +1,29 @@
 {
-  "version": "1.6.2",
+  "version": "1.7.0",
   "core": {
     "version": "2.0.1",
     "file": "kies-launcher-core-2.0.1.zip",
     "size": 717717,
-    "sha256": "72fbc2f3e7836705403a0aafb7d418f9d8c1c9878a9ae08c1583f729cba3b02f",
+    "sha256": "3701287a659a09946ebfef9ff6ae7035ec44d5834eaee9388af6d98d61a9a4f8",
     "minLauncher": "1.2.0"
   },
-  "file": "kies-game-1.6.2.zip",
-  "size": 835491,
-  "sha256": "682e405a17e12dd80d1d9ce068633cfc40d9b2115d143956461ce9c17a2d9ae1",
+  "file": "kies-game-1.7.0.zip",
+  "size": 837290,
+  "sha256": "f987aa628d88b14066c9153f6032c00f24881d1ea8453e4cb01eed4674f0eff1",
   "launcher": "1.2.0",
   "discordAppId": "1576157912529895514",
   "notes": [
+    {
+      "version": "1.7.0",
+      "date": "28 Nov 2026",
+      "items": [
+        "Culling for smoother FPS: the ground is split into 64 tiles, so tiles you can't see aren't drawn (in the shadow pass too)",
+        "Ore rocks are grouped into 64 m chunks, so chunks off-screen or past the fog are skipped",
+        "Buildings, trees, boulders, dropped items and kies past the fog aren't drawn. How far you can see follows your Quality setting",
+        "The giant boulders can be mined: hold left-click with a pickaxe. You get a pile of stone (more from big ones and ones with spires) and a chance of iron, gold or diamonds. Better pickaxes break them faster",
+        "Broken boulders stay broken, saved and shared with everyone in the game"
+      ]
+    },
     {
       "version": "1.6.2",
       "date": "28 Nov 2026",
