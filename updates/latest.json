@@ -1,18 +1,33 @@
 {
-  "version": "1.4.1",
+  "version": "1.5.0",
   "core": {
     "version": "2.0.1",
     "file": "kies-launcher-core-2.0.1.zip",
     "size": 717717,
-    "sha256": "9a1e9e4710a8a5ec20b79cbec1bb38670a982282a1b02b43bc89720ddb236ff3",
+    "sha256": "aeb674bc115925e444fa336d178ef5d635be547f8d29a8bd76d9acd93676e72f",
     "minLauncher": "1.2.0"
   },
-  "file": "kies-game-1.4.1.zip",
-  "size": 823574,
-  "sha256": "9412983f5cf23f2c301ee5153db9d92fbb6d9fab4f5b6043184885abc467fcc1",
+  "file": "kies-game-1.5.0.zip",
+  "size": 831012,
+  "sha256": "62e4050f38ecb80fd4e1146f67d536cbb211b900c1ae72f543afc07994a4a5dc",
   "launcher": "1.2.0",
   "discordAppId": "1576157912529895514",
   "notes": [
+    {
+      "version": "1.5.0",
+      "date": "28 Nov 2026",
+      "items": [
+        "4 new bosses: Celestial Key (jump the judgement rings, dodge heaven beams), Cursed King (curse circle reverses your controls, shadow-steps behind you), Meme Lord (airhorn blasts, a WASD dance-off) and Galaxy Key (meteor shower, supernova)",
+        "The first boss has 2,000 HP. Every boss after you've beaten one has 20,000 HP, summons more babies, and gives birth to 3 big babies at 2/3 and 1/3 health",
+        "Escaping no longer ends your world: hit Keep playing for the boss hunt",
+        "Boss Beacon (40 gold, 25 iron, 6 diamonds): calls a boss anywhere on Jupiter after your first escape",
+        "Bosses drop Boss Cores and their trophy. Cores make Jupiterite pickaxes and swords, the strongest tier. Trophies can be placed in your base",
+        "Day and night cycle: about 3½ minutes of night every 10 minutes, with stars, moonlight and a head torch that turns on by itself",
+        "Twice as many kies by day, four times as many at night, plus glowing night kies (420 HP) that drop diamonds",
+        "3× more ore rocks, including in existing worlds",
+        "Fixed: the 'Knocked out' screen could show through the win screen"
+      ]
+    },
     {
       "version": "1.4.1",
       "date": "28 Nov 2026",
