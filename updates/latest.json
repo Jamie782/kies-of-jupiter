@@ -1,15 +1,15 @@
 {
   "version": "1.3.3",
   "core": {
-    "version": "2.0.0",
-    "file": "kies-launcher-core-2.0.0.zip",
-    "size": 717740,
-    "sha256": "65ec8af062e45a44cab8122d56f0be59d21f47b49af3a6450031385ab0868699",
+    "version": "2.0.1",
+    "file": "kies-launcher-core-2.0.1.zip",
+    "size": 717717,
+    "sha256": "b7afe00774a991a50dce8c51eebe6fb372f9534c18c30af74f19ade3e3978685",
     "minLauncher": "1.2.0"
   },
   "file": "kies-game-1.3.3.zip",
   "size": 820088,
-  "sha256": "f6fab064b180bbc1d53bb49d7128e9ffe4d5787ab9805c83568bffa0e75f3130",
+  "sha256": "138a88feacef7be5132df402c1aa7ff9c104c361e58cec9bb7d648adc30df541",
   "launcher": "1.2.0",
   "discordAppId": "1576157912529895514",
   "notes": [
