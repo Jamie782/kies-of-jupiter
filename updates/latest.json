@@ -1,18 +1,25 @@
 {
-  "version": "1.6.1",
+  "version": "1.6.2",
   "core": {
     "version": "2.0.1",
     "file": "kies-launcher-core-2.0.1.zip",
     "size": 717717,
-    "sha256": "95505ca4ab066418efe9e0c1bb5d8bf070882e3d59294e24d192ade1d652385f",
+    "sha256": "72fbc2f3e7836705403a0aafb7d418f9d8c1c9878a9ae08c1583f729cba3b02f",
     "minLauncher": "1.2.0"
   },
-  "file": "kies-game-1.6.1.zip",
-  "size": 835471,
-  "sha256": "c92daffb491aad99d427d3f9575b2eb328fcf449b2eb797391acbefd44c84a9c",
+  "file": "kies-game-1.6.2.zip",
+  "size": 835491,
+  "sha256": "682e405a17e12dd80d1d9ce068633cfc40d9b2115d143956461ce9c17a2d9ae1",
   "launcher": "1.2.0",
   "discordAppId": "1576157912529895514",
   "notes": [
+    {
+      "version": "1.6.2",
+      "date": "28 Nov 2026",
+      "items": [
+        "Fixed for real: joining a friend's game stuck on 'Joining lobby'. The online connection refuses anything over 16 KB and the world is about 100 KB, so it's now sent in small pieces"
+      ]
+    },
     {
       "version": "1.6.1",
       "date": "28 Nov 2026",
