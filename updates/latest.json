@@ -1,18 +1,29 @@
 {
-  "version": "1.8.0",
+  "version": "1.8.1",
   "core": {
     "version": "2.0.1",
     "file": "kies-launcher-core-2.0.1.zip",
     "size": 717717,
-    "sha256": "38f72b96821da4bd80b0afdfae336691739e3e006fdd4902e6dbe173529964c8",
+    "sha256": "c7b6754ce6c82edad7808d2de592ba785a6ee296074249d8bea4a7501700d4d1",
     "minLauncher": "1.2.0"
   },
-  "file": "kies-game-1.8.0.zip",
-  "size": 851632,
-  "sha256": "98acc7286c22a74e2396ab9c104d44a3b4f88f5b27e84356d50a1fedde5dbae5",
+  "file": "kies-game-1.8.1.zip",
+  "size": 852918,
+  "sha256": "23cd7c52a16a4b7bfe9cc767707b883efff25c372b409f2738440e70123ef0e5",
   "launcher": "1.3.0",
   "discordAppId": "1576157912529895514",
   "notes": [
+    {
+      "version": "1.8.1",
+      "date": "1 Dec 2026",
+      "items": [
+        "Fixed: picking up a placed trophy (or anything else) with a full backpack deleted it. Now it says your inventory is full and leaves it where it is",
+        "Fixed: any item that doesn't fit in your backpack is dropped at your feet instead of disappearing",
+        "Lost trophies are restored: when you load a world, any trophy you've earned that isn't in your backpack, placed in your base, or on the ground comes back (once per world)",
+        "New: Flamethrower (creative mode only). Hold left-click for a 14 m cone of fire that does 2,000 damage a second to every key and boss in it",
+        "Fixed: directional particle effects shooting upward"
+      ]
+    },
     {
       "version": "1.8.0",
       "date": "1 Dec 2026",
